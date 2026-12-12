@@ -87,3 +87,45 @@ See [docs/API.md](docs/API.md).
 GitHub: https://github.com/omparkashkachhi
 
 LinkedIn: https://linkedin.com/in/om-parkash-ab85513ab/
+
+## Application Screenshots
+
+### Customer Mobile Application
+
+| Home | Search |
+|---|---|
+| ![Home](screenshots/customers_screenshot/home.jpeg) | ![Search](screenshots/customers_screenshot/search.jpeg) |
+
+| Book Categories | Science |
+|---|---|
+| ![Technology](screenshots/customers_screenshot/technology.jpeg) | ![Science](screenshots/customers_screenshot/science.jpeg) |
+
+| Fiction | Business |
+|---|---|
+| ![Fiction](screenshots/customers_screenshot/fiction.jpeg) | ![Business](screenshots/customers_screenshot/business.jpeg) |
+
+| Cart | Checkout |
+|---|---|
+| ![Cart](screenshots/customers_screenshot/cart.jpeg) | ![Checkout](screenshots/customers_screenshot/checkout.jpeg) |
+
+| Profile | Wishlist |
+|---|---|
+| ![Profile](screenshots/customers_screenshot/profile.jpeg) | ![Wishlist](screenshots/customers_screenshot/wishlist.jpeg) |
+
+### Admin Dashboard
+
+| Dashboard | Dashboard Overview |
+|---|---|
+| ![Dashboard](screenshots/Admin_panel_screenshot/dasboard_1.png) | ![Dashboard](screenshots/Admin_panel_screenshot/dashboard_2.png) |
+
+| Manage Books | Book Categories |
+|---|---|
+| ![Manage Books](screenshots/Admin_panel_screenshot/manage_book_1.png) | ![Categories](screenshots/Admin_panel_screenshot/books_category.png) |
+
+| Customers | Store Settings |
+|---|---|
+| ![Customers](screenshots/Admin_panel_screenshot/customers.png) | ![Settings](screenshots/Admin_panel_screenshot/store_settings.png) |
+
+| Manage Books | Sale Banner |
+|---|---|
+| ![Manage Books](screenshots/Admin_panel_screenshot/manage_book_2.png) | ![Sale Banner](screenshots/Admin_panel_screenshot/sale_banner.png) |
