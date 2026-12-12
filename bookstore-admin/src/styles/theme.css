@@ -1,0 +1,260 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root {
+  /* OCEAN FRESH - LIGHT MODE */
+  --bg-main: #F0F8FF;
+  --bg-surface: #FFFFFF;
+  --bg-sidebar: #FFFFFF;
+  --bg-navbar: rgba(255, 255, 255, 0.88);
+  --bg-input: #F1F5F9;
+  --bg-hover: #E0F2FE;
+
+  /* Brand & Accent Colors */
+  --primary: #0052CC;
+  --primary-hover: #003E99;
+  --accent-sky: #0EA5E9;
+  --accent-sky-glow: rgba(14, 165, 233, 0.25);
+  --accent-gold: #F59E0B;
+  --accent-gold-bg: rgba(245, 158, 11, 0.14);
+
+  /* Typography */
+  --text-primary: #0A192F;
+  --text-secondary: #475569;
+  --text-muted: #94A3B8;
+
+  /* Borders & Shadows */
+  --border-color: #DBEAFE;
+  --shadow-sm: 0 2px 8px rgba(10, 25, 47, 0.04);
+  --shadow-md: 0 8px 24px rgba(0, 82, 204, 0.08);
+  --shadow-card: 0 4px 16px rgba(14, 165, 233, 0.07);
+
+  /* Status Badges */
+  --status-delivered-bg: #DCFCE7;
+  --status-delivered-text: #15803D;
+  --status-pending-bg: #FEF3C7;
+  --status-pending-text: #B45309;
+  --status-shipped-bg: #E0F2FE;
+  --status-shipped-text: #0369A1;
+  --status-cancelled-bg: #FEE2E2;
+  --status-cancelled-text: #B91C1C;
+
+  /* Layout */
+  --sidebar-width: 260px;
+  --sidebar-collapsed-width: 80px;
+  --navbar-height: 70px;
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-pill: 9999px;
+}
+
+[data-theme="dark"] {
+  --bg-main: #061121;
+  --bg-surface: #0D1E36;
+  --bg-sidebar: #091629;
+  --bg-navbar: rgba(9, 22, 41, 0.88);
+  --bg-input: #152844;
+  --bg-hover: #162E52;
+
+  --primary: #0EA5E9;
+  --primary-hover: #38BDF8;
+  --accent-sky: #00B4D8;
+  --accent-sky-glow: rgba(14, 165, 233, 0.35);
+  --accent-gold: #FBBF24;
+  --accent-gold-bg: rgba(251, 191, 36, 0.15);
+
+  --text-primary: #F8FAFC;
+  --text-secondary: #94A3B8;
+  --text-muted: #64748B;
+
+  --border-color: #1E3A5F;
+  --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 10px 30px rgba(0, 0, 0, 0.45);
+  --shadow-card: 0 6px 20px rgba(0, 0, 0, 0.35);
+
+  --status-delivered-bg: rgba(34, 197, 94, 0.18);
+  --status-delivered-text: #4ADE80;
+  --status-pending-bg: rgba(245, 158, 11, 0.18);
+  --status-pending-text: #FBBF24;
+  --status-shipped-bg: rgba(14, 165, 233, 0.18);
+  --status-shipped-text: #38BDF8;
+  --status-cancelled-bg: rgba(239, 68, 68, 0.18);
+  --status-cancelled-text: #F87171;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: var(--bg-main);
+  color: var(--text-primary);
+  transition: background-color 0.3s ease, color 0.3s ease;
+  overflow-x: hidden;
+}
+
+.ocean-banner-gradient {
+  background: linear-gradient(135deg, #003580 0%, #0066CC 55%, #0EA5E9 100%);
+  color: #FFFFFF;
+  border-radius: var(--radius-lg);
+  box-shadow: 0 10px 25px rgba(0, 102, 204, 0.25);
+}
+
+.btn-ocean-primary {
+  background: linear-gradient(135deg, var(--primary), var(--accent-sky));
+  color: #FFFFFF;
+  border: none;
+  padding: 10px 18px;
+  border-radius: var(--radius-md);
+  font-weight: 500;
+  font-size: 0.88rem;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: all 0.25s ease;
+  box-shadow: 0 4px 14px var(--accent-sky-glow);
+}
+
+.btn-ocean-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px var(--accent-sky-glow);
+}
+
+.btn-ocean-secondary {
+  background-color: var(--bg-input);
+  color: var(--text-primary);
+  border: 1px solid var(--border-color);
+  padding: 10px 18px;
+  border-radius: var(--radius-md);
+  font-weight: 500;
+  font-size: 0.88rem;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: 0.2s;
+}
+
+.btn-ocean-secondary:hover {
+  border-color: var(--accent-sky);
+  background-color: var(--bg-hover);
+}
+
+.btn-ocean-gold {
+  background-color: var(--accent-gold);
+  color: #0A192F;
+  border: none;
+  padding: 10px 20px;
+  border-radius: var(--radius-pill);
+  font-weight: 600;
+  font-size: 0.88rem;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.2s ease;
+}
+
+.btn-ocean-gold:hover {
+  filter: brightness(1.08);
+  transform: translateY(-1px);
+}
+
+.ocean-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 22px;
+  box-shadow: var(--shadow-card);
+  transition: all 0.3s ease;
+}
+
+.ocean-input, .ocean-select, .ocean-textarea {
+  width: 100%;
+  background-color: var(--bg-input);
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+  padding: 11px 15px;
+  border-radius: var(--radius-md);
+  font-size: 0.88rem;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.ocean-input:focus, .ocean-select:focus, .ocean-textarea:focus {
+  border-color: var(--accent-sky);
+  box-shadow: 0 0 0 3px var(--accent-sky-glow);
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 22px;
+}
+
+.page-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.page-subtitle {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+/* Tables */
+.ocean-table-wrapper {
+  overflow-x: auto;
+}
+
+.ocean-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.ocean-table th {
+  padding: 13px 14px;
+  border-bottom: 1px solid var(--border-color);
+  color: var(--text-secondary);
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.ocean-table td {
+  padding: 14px;
+  border-bottom: 1px solid var(--border-color);
+  font-size: 0.88rem;
+  vertical-align: middle;
+}
+
+.ocean-table tbody tr:hover {
+  background-color: var(--bg-hover);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-main);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-sky);
+}

@@ -1,0 +1,29 @@
+
+# Node.js
+node_modules/
+.env
+.env.*
+!.env.example
+
+# React
+dist/
+build/
+.vite/
+
+# Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
